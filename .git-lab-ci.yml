@@ -1,0 +1,11 @@
+stages:
+  - build
+
+build:
+  stage: build
+  image: openjdk:21-ea-oracle
+  script:
+    - ./gradlew build
+  artifacts:
+    paths:
+      - ./build/libs/
