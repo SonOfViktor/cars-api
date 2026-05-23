@@ -19,6 +19,7 @@ smoke test:
     - java -jar ./build/libs/cars-api.jar &
     - sleep 30
     - curl http://localhost:5000/actuator/health | grep "UP"
+    - curl http://localhost:5000/actuator/info | grep $CI_PIPELINE_IID
 
 deploy:
   stage: deploy

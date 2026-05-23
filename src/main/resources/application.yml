@@ -21,6 +21,6 @@ server:
 
 info:
   app:
-    version: CI_PIPELINE_IID
-    commit: CI_COMMIT_SHORT_SHA
-    branch: CI_COMMIT_BRANCH
+    version: ${CI_PIPELINE_IID:0}
+    commit: ${CI_COMMIT_SHORT_SHA}
+    branch: ${CI_COMMIT_BRANCH:master}
