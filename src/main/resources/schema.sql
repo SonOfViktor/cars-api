@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS cars;
+
+CREATE TABLE cars (
+  id INT PRIMARY KEY,
+  manufacturer VARCHAR(250) NOT NULL,
+  model VARCHAR(250) NOT NULL,
+  build VARCHAR(15) DEFAULT NULL
+);

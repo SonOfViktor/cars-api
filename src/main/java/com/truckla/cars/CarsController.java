@@ -26,7 +26,8 @@ public class CarsController {
 
     @GetMapping(value = "/{id}")
     public Car getCarById(@PathVariable("id") long id) {
-        return repository.getOne(id);
+        return repository.findById(id)
+                .orElseThrow(() -> new IllegalArgumentException("Машины не существует"));
     }
 
     @DeleteMapping(value = "/{id}")
